@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="app.StudentFormController">
+
+
+
+    <center>
+        <VBox spacing="8.0">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <GridPane hgap="8" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="30"/>
+                    <ColumnConstraints percentWidth="70"/>
+                </columnConstraints>
+                <children>
+                    <Label text="ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtID" prefColumnCount="18" promptText="e.g., 1"
+                               GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                    <Label text="Name:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtName" prefColumnCount="18" promptText="e.g., Alice"
+                               GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                    <Label text="Age:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtAge" prefColumnCount="18" promptText="e.g., 20"
+                               GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                    <Label text="GPA:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtGPA" prefColumnCount="18" promptText="e.g., 3.5"
+                               GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                    <Label text="Address:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtAddress" prefColumnCount="18" promptText="e.g., Colombo"
+                               GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+                </children>
+            </GridPane>
+
+            <HBox spacing="8">
+                <Button text="Insert" onAction="#onInsert"/>
+                <Button text="Update" onAction="#onUpdate"/>
+                <Button text="Delete" onAction="#onDelete"/>
+                <Button text="Clear"  onAction="#onClear"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
